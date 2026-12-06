@@ -149,7 +149,7 @@ RUN_MINUTES=100000 python oracle_sniper.py
 
 Built and maintained by **[GhostDevExplains](https://www.youtube.com/@ghostdevexplains)**.
 
-Subscribe for more tutorials on cloud computing, AI development tools, automation, and developer resources.
+Subscribe for more tutorials on cloud computing, AI development tools, automation, and developer resources
 
 **YouTube:** https://www.youtube.com/@ghostdevexplains
 **Website:** https://www.ghostdevexplains.com
