@@ -1,7 +1,7 @@
 name: OCI A1 Sniper
 
 # Safe for public repos:
-#  - every account-specific value is a SECRET (secrets are masked in logs, vars are not)
+#  - every account-specific value is a SECRET (secrets are masked in logs, var are not)
 #  - no pull_request trigger, so forks can never get the secrets
 #  - the script redacts OCIDs / IPs / emails from everything it prints
 
